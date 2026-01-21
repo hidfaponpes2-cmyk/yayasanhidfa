@@ -1,0 +1,218 @@
+<!DOCTYPE html>
+<html lang="id">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>YAYASAN HIDAYATUL FAUZANIYYAH</title>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600&display=swap" rel="stylesheet">
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: 'Poppins', sans-serif;
+        }
+
+        body {
+            background-color: #e0fdfd;
+            color: #000;
+        }
+
+        header {
+            background-color: #ffffff;
+            color: #fff;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding: 15px 30px;
+        }
+
+        header h1 {
+            font-size: 18px;
+        }
+
+        nav button {
+            background-color: #00b894;
+            border: none;
+            color: #ffffff;
+            padding: 10px 20px;
+            margin-left: 10px;
+            border-radius: 8px;
+            cursor: pointer;
+            transition: transform 0.3s ease, background-color 0.3s ease;
+        }
+
+        nav button:hover {
+            background-color: #00a383;
+            transform: scale(1.1);
+        }
+
+        .hero {
+            text-align: center;
+            padding: 40px 20px;
+        }
+
+        .hero h2 {
+            color: #005f4c;
+            margin-bottom: 10px;
+        }
+
+        .hero p {
+            margin-bottom: 30px;
+            font-size: 18px;
+        }
+
+        .cards {
+            display: flex;
+            justify-content: center;
+            gap: 40px;
+            flex-wrap: wrap;
+        }
+
+        .card {
+            background-color: #fff;
+            border-radius: 12px;
+            box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+            width: 300px;
+            display: flex;
+            flex-direction: column;
+            justify-content: space-between;
+            padding: 20px;
+            text-align: center;
+            transition: transform 0.3s ease;
+        }
+
+        .card:hover {
+            transform: translateY(-10px);
+        }
+
+        .card img {
+            max-width: 100%;
+            border-radius: 8px;
+            margin-bottom: 15px;
+        }
+
+        .card h3 {
+            margin-bottom: 10px;
+        }
+
+        .card p {
+            flex-grow: 1;
+            margin-bottom: 20px;
+        }
+
+        .card button {
+            background-color: #00b894;
+            border: none;
+            padding: 10px 20px;
+            color: #fff;
+            border-radius: 8px;
+            cursor: pointer;
+            transition: transform 0.3s ease, background-color 0.3s ease;
+        }
+
+        .card button:hover {
+            background-color: #00a383;
+            transform: scale(1.05);
+        }
+
+        footer {
+            background-color: #151515;
+            color: #fff;
+            padding: 30px 20px;
+            text-align: center;
+        }
+
+        .footer-content {
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            gap: 10px;
+        }
+
+        .footer-content p {
+            max-width: 600px;
+            font-size: 14px;
+        }
+
+        .footer-content a {
+            color: #00b894;
+            text-decoration: none;
+        }
+    </style>
+</head>
+    </style>
+</head>
+
+<body>
+
+  <header>
+  <div style="display: flex; align-items: center; gap: 15px;">
+    <img src="logoyys.png" alt="Logo Yayasan" style="height: 70px;">
+    <img src="arabyys1.png" alt="Tulisan Arab" style="height:70px;">
+  </div>
+  <nav>
+    <button onclick="scrollToTop()">Beranda</button>
+    <button onclick="window.location.href='kontak.html'">Kontak</button>
+  </nav>
+</header>
+
+  <section class="hero">
+    <h2>SELAMAT DATANG<br>DI</h2>
+    <h2>YAYASAN HIDAYATUL FAUZANIYYAH</h2>
+    <p>Mendidik generasi berakhlak mulia, berilmu untuk masa depan yang lebih baik</p>
+
+        <div class="cards">
+            <div class="card">
+                <img src="pondok1.jpg" alt="Pondok Pesantren">
+                <h3>Pondok Pesantren Hidayatul Fauzaniyyah</h3>
+                <p>Pendidikan Islam dengan kurikulum komprehensif untuk membentuk karakter santri yang berakhlak mulia.</p>
+               <button onclick="window.location.href='pondok.html'">Selengkapnya ➤</button>
+            </div>
+            <div class="card">
+                <img src="smp1.jpg" alt="SMP Islam Terpadu">
+                <h3>SMP Islam Terpadu Al Hambra</h3>
+                <p>Pendidikan formal berbasis pondok pesantren dengan kurikulum nasional.</p>
+                <button onclick="window.location.href='smp.html'">Selengkapnya ➤</button>
+            </div>
+             <div class="cards">
+            <div class="card">
+                <img src="unitusaha.jpg" alt="Pondok Pesantren">
+                <h3>Unit Usaha Yayasan Hidayatul Fauzaniyyah</h3>
+                <p>unit usaha yayasan yang berfokus pada bidang pertanian dan perindustrian yang dikelola langsung oleh para santri</p>
+               <button onclick="window.location.href='unitusaha.html'">Selengkapnya ➤</button>
+            </div>
+        </div>
+    </section>
+
+ <footer>
+  <div class="footer-content">
+    <p>Yayasan Hidayatul Fauzaniyyah <br> Mendidik generasi berakhlak mulia, berilmu untuk masa depan yang lebih baik</p>
+    <p>Kontak: <br>
+      Ust. Irfan Fathurrohman, S.Pd.I : +62 812-2669-9811 |<br>
+      Usth. Zakiyah Aminah, S.Pd.I : +62 831-5427-446<br>
+      Ust. Acep Muhamad H.H, S.Pd.I : +62 882-3901-2678 <br>
+      yayasanhidfa@gmail.com | hidfaponpes2@gmail.com | Smpitalhambra@gmail.com
+    </p>
+
+    <div style="display: flex; justify-content: center; gap: 15px; margin-top: 10px;">
+      <!-- Facebook -->
+      <a href="https://www.facebook.com/profile.php?id=100082979004733&mibextid=ZbWKwL" target="_blank" title="Kunjungi Facebook">
+        <img src="FB.png" alt="Facebook" width="30" height="30" style="cursor: pointer;">
+      </a>
+
+      <!-- Instagram -->
+      <a href="https://www.instagram.com/pp.hidayatulfauzaniyyah?igsh=bHExc2V2d3l5ODAw" target="_blank" title="Kunjungi Instagram">
+        <img src="IG.png" alt="Instagram" width="30" height="30" style="cursor: pointer;">
+      </a>
+
+      <!-- TikTok -->
+      <a href="https://www.tiktok.com/@pphidfa1974?_t=8mtbTHRCwwa&_r=1" target="_blank" title="Kunjungi TikTok">
+        <img src="TT.png" alt="TikTok" width="30" height="30" style="cursor: pointer;">
+      </a>
+    </div>
+
+    <p style="margin-top: 15px;">&copy; 2025 Yayasan Hidayatul Fauzaniyyah. Hak Cipta Dilindungi</p>
+  </div>
+</footer>
